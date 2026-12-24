@@ -6,7 +6,7 @@ PodBox is a Rockbox fork for iPod classic hardware. vPod, the iPod Classic emula
 
 - Small site: https://y1-community.github.io/podbox-vpod/
 - Preview release and `rom_y2.zip`: https://github.com/y1-community/podbox-vpod/releases/tag/26.12.19
-- SHA-256 of `rom_y2.zip`: `741c29a671223b22add61d28d979dd8884cfa06e3e55511f51208e6f0307b0d4`
+- SHA-256 of `rom_y2.zip`: `b6ad80c917469e5878878da9c1514d7e573dd31b5af11c032d615442943f50f6`
 - Main project, documentation and progress: https://ryan-specter.github.io/y2linux-vpod/
 - How to get it and all preview builds: https://ryan-specter.github.io/y2linux-vpod/get/#preview
 - For developers: https://ryan-specter.github.io/y2linux-vpod/developers/
@@ -31,6 +31,8 @@ PodBox is a Rockbox fork for iPod classic hardware. vPod, the iPod Classic emula
 **Bluetooth and Wi-Fi add-ons are a work in progress.** On Rockbox and its forks, the Bluetooth and Wi-Fi add-ons are preview versions. They can change, and not every build carries every part yet. PodBox 26.12.19 has no Rockbox plugin loader, so it cannot show Rockbox plugins or `.rock` add-ons at all.
 
 **Bluetooth, Wi-Fi and Audio Output settings are always close.** Hold **Menu/Back** and **Select/OK** together at any time, on any screen, on any firmware: iPod classic, RepriseOS, Rockbox, PodBox or RockPod. The Quick Menu opens over what you are doing. Turn the wheel to Bluetooth, Wi-Fi or Audio Output, press Select/OK to open it, then press Menu/Back to close the menu and go back. Your music keeps playing.
+
+**Power and Hold.** The Y2 has no separate Hold switch. A short press of **Power** turns Hold on or off on a lit screen. While Hold is on, the wheel, buttons and Quick Menu are ignored, but music keeps playing. Press Power again to unlock. On a dark screen, Power only wakes the screen; if Hold was on, press Power again to unlock. Hold Power for about 10 seconds to restart the Y2.
 
 ## What is inside
 
