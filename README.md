@@ -6,7 +6,7 @@ PodBox is a Rockbox fork for iPod classic hardware. vPod, the iPod Classic emula
 
 - Small site: https://y1-community.github.io/podbox-vpod/
 - Preview release and `rom_y2.zip`: https://github.com/y1-community/podbox-vpod/releases/tag/26.12.19
-- SHA-256 of `rom_y2.zip`: `8c222ae374e627f0bea36ffa0bff29ead518fbbd76e785664dcf28d46f3c042e`
+- SHA-256 of `rom_y2.zip`: `a6679e4a9b21899f32a0bcea51bf6e007765e9101ecb906ebdc6c2dc98e7418e`
 - Main project, documentation and progress: https://ryan-specter.github.io/y2linux-vpod/
 - How to get it and all preview builds: https://ryan-specter.github.io/y2linux-vpod/get/#preview
 - For developers: https://ryan-specter.github.io/y2linux-vpod/developers/
