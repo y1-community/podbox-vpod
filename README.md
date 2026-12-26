@@ -2,27 +2,24 @@
 
 PodBox is a Rockbox fork for iPod classic hardware. vPod, the iPod Classic emulator, runs it on the Innioasis Y2 on top of Iridium, the Linux distribution forked from Y2Linux.
 
-**Preview development build. Not a finished public release. Innioasis Updater entry: coming soon.**
+**Preview development build. Not a finished public release. This preview is on GitHub; RepriseOS and Rockbox preview releases are available for the Y2 in Innioasis Updater CE now, and more firmwares will land there later.**
 
 - Small site: https://y1-community.github.io/podbox-vpod/
 - Preview release and `rom_y2.zip`: https://github.com/y1-community/podbox-vpod/releases/tag/26.12.19
-- SHA-256 of `rom_y2.zip`: `b6ad80c917469e5878878da9c1514d7e573dd31b5af11c032d615442943f50f6`
+- SHA-256 of `rom_y2.zip`: `edecdcd90baf0918b9fc42af2cae18744b0589be816b45a5ccf12fc081baf049`
 - Main project, documentation and progress: https://ryan-specter.github.io/y2linux-vpod/
 - How to get it and all preview builds: https://ryan-specter.github.io/y2linux-vpod/get/#preview
 - For developers: https://ryan-specter.github.io/y2linux-vpod/developers/
 - Extension repository, Linux payloads and Update Extensions: https://github.com/ryan-specter/y2linux-vpod/blob/main/docs/EXTENSIONS.md
 - How it was made: https://ryan-specter.github.io/y2linux-vpod/how-it-was-built/
 
-## Get it in Innioasis Updater
+## Get this preview
 
-**This is iPod classic firmware.** PodBox is made for iPod classic hardware. vPod is the iPod Classic emulator that runs it on your Innioasis Y2, on top of Iridium, the Linux distribution forked from Y2Linux. Innioasis Updater installs it for you.
+**This is iPod classic firmware.** PodBox is made for iPod classic hardware. vPod is the iPod Classic emulator that runs it on your Innioasis Y2, on top of Iridium, the Linux distribution forked from Y2Linux.
 
-1. Connect your Y2 to your computer and open Innioasis Updater.
-2. Choose PodBox in the firmware list for Y2.
-3. Click Install and leave the cable alone until the player finishes.
-4. Put the microSD card in if it is out, then follow the first-start questions. Select is Choose a Network. Menu is Don't connect. If it offers newer software, Menu is Use this version. A failed download offers Try Again.
+**This preview is on GitHub.** PodBox is not in Innioasis Updater CE yet. RepriseOS and Rockbox preview releases are available for the Y2 in Innioasis Updater CE now. Download this preview from its release: https://github.com/y1-community/podbox-vpod/releases/tag/26.12.19
 
-**Coming Soon in Innioasis Updater.** Innioasis Updater releases are coming soon. Preview development builds for testers are in the release above. They are not the public Updater release yet.
+More firmwares will land in Innioasis Updater CE in the future. Preview builds for PodBox, RockPod, iPod classic and Iridium Full are on GitHub (see the main site).
 
 **Flash first. Then the card.** Installing PodBox writes the player and leaves the card as it is. A new card is wiped and repartitioned for vPod on the first start. Back up your music and files first. To run the questions again later, open Iridium Settings, Reset, Set up again. That keeps the music.
 
@@ -34,6 +31,7 @@ PodBox is a Rockbox fork for iPod classic hardware. vPod, the iPod Classic emula
 
 **Power and Hold.** The Y2 has no separate Hold switch. A short press of **Power** turns Hold on or off on a lit screen. While Hold is on, the wheel, buttons and Quick Menu are ignored, but music keeps playing. Press Power again to unlock. On a dark screen, Power only wakes the screen; if Hold was on, press Power again to unlock. Hold Power for about 10 seconds to restart the Y2.
 
+FM radio and voice recording are not supported yet. See [what is not built yet](https://ryan-specter.github.io/y2linux-vpod/ipod-classic/#not-yet).
 ## What is inside
 
 - PodBox build 261219 for iPod classic 6G, run by vPod on the Y2.
